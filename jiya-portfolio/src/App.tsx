@@ -1,7 +1,6 @@
+import { FaGithub as Github, FaLinkedin as Linkedin } from 'react-icons/fa';
 import { useState, type FormEvent } from 'react';
 import {
-  Github,
-  Linkedin,
   Mail,
   ExternalLink,
   Code2,
