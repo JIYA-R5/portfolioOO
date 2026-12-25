@@ -345,14 +345,11 @@ export default function App() {
 
               <div className="relative w-60 h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl bg-gradient-to-br from-sky-100 via-teal-50 to-indigo-100 flex items-center justify-center">
                 {/* Tip: Drop avatar.png in public/ and use <img src="/avatar.png" ... /> */}
-                <div className="text-center p-6">
-                  <div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-emerald-500 to-cyan-500 text-white flex items-center justify-center text-3xl font-extrabold shadow-lg mb-3">
-                    {profileData.initials}
-                  </div>
-                  <p className="text-xs font-semibold text-slate-600">
-                    Add <code className="bg-white px-1.5 py-0.5 rounded">public/avatar.png</code> to show your photo
-                  </p>
-                </div>
+                <img
+                  src="/avatar.png"
+                  alt="Jiya Shah"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
 
               <div className="absolute top-2 left-0 px-3.5 py-2 rounded-xl bg-white/95 shadow-lg border border-slate-100 text-xs font-semibold text-slate-800">
@@ -467,9 +464,8 @@ export default function App() {
               {journeyData.map((item) => (
                 <div
                   key={item.title}
-                  className={`bg-white/75 backdrop-blur-md border border-white/90 shadow-md rounded-2xl p-5 border-l-4 ${
-                    item.accentColor === 'teal' ? 'border-l-teal-500' : 'border-l-cyan-500'
-                  }`}
+                  className={`bg-white/75 backdrop-blur-md border border-white/90 shadow-md rounded-2xl p-5 border-l-4 ${item.accentColor === 'teal' ? 'border-l-teal-500' : 'border-l-cyan-500'
+                    }`}
                 >
                   <span className="text-xs font-bold text-teal-700 uppercase">{item.period}</span>
                   <h3 className="text-lg font-bold text-slate-900 mt-1">{item.title}</h3>
