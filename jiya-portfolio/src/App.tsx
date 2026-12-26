@@ -339,11 +339,9 @@ export default function App() {
 
           {/* Right Avatar Card */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-72 h-72 sm:w-88 sm:h-88 md:w-96 md:h-96 flex items-center justify-center">
-              <div className="absolute inset-0 rounded-full border-2 border-cyan-300/40" />
-              <div className="absolute inset-4 rounded-full border-2 border-emerald-300/50" />
+            <div className="relative w-72 h-96 sm:w-80 sm:h-[26rem] md:w-96 md:h-[30rem] flex items-center justify-center">
 
-              <div className="relative w-60 h-60 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl bg-gradient-to-br from-sky-100 via-teal-50 to-indigo-100 flex items-center justify-center">
+              <div className="w-full h-full rounded-3xl">
                 {/* Tip: Drop avatar.png in public/ and use <img src="/avatar.png" ... /> */}
                 <img
                   src="/avatar.png"
