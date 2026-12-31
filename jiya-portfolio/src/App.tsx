@@ -342,12 +342,17 @@ export default function App() {
             <div className="relative w-72 h-96 sm:w-80 sm:h-[26rem] md:w-96 md:h-[30rem] flex items-center justify-center">
 
               <div className="w-full h-full rounded-3xl">
-                {/* Tip: Drop avatar.png in public/ and use <img src="/avatar.png" ... /> */}
-                <img
-                  src="/avatar.png"
-                  alt="Jiya Shah"
-                  className="w-full h-full object-cover object-top"
-                />
+
+                <div className="tf">
+                  <div className="tf-stack">
+                    <span className="tf-layer tf-back"></span>
+                    <span className="tf-layer tf-mid"></span>
+                    <div className="tf-card">
+                      <img src="/avatar.png" alt="Jiya Shah" />
+                    </div>
+                    <span className="tf-star" aria-hidden="true"><i></i></span>
+                  </div>
+                </div>
               </div>
 
               <div className="absolute top-2 left-0 px-3.5 py-2 rounded-xl bg-white/95 shadow-lg border border-slate-100 text-xs font-semibold text-slate-800">
