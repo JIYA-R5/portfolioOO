@@ -37,8 +37,8 @@ export const profileData = {
   tagline: 'SY Computer Engineering Student | Explorer • Builder • Learner',
   bio: 'Second-year Computer Engineering student passionate about solving real-world problems and building functional software. Currently strengthening Data Structures & Algorithms, writing code in Python & C, and crafting clean web interfaces.',
   email: 'jiya.shah@example.com',
-  githubUrl: 'https://github.com/yourusername',
-  linkedinUrl: 'https://linkedin.com/in/yourusername',
+  githubUrl: 'https://github.com/JIYA-R5',
+  linkedinUrl: 'https://www.linkedin.com/in/jiya-shah-79ab51391/',
   resumeUrl: '/resume.pdf',
   highlights: [
     '🚀 3 Deployed Projects',
@@ -54,8 +54,8 @@ export const projectsData: Project[] = [
     description:
       'Responsive web app enabling campus students to browse daily canteen menus and pre-order meals to cut break-time wait queues.',
     techStack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
-    liveUrl: 'https://your-svit-canteen.vercel.app',
-    repoUrl: 'https://github.com/yourusername/svit-canteen',
+    liveUrl: 'https://svit-canteen-frontend.vercel.app/',
+    repoUrl: 'https://github.com/JIYA-R5/svit-canteen-frontend',
     liveLabel: 'Live Demo',
     repoLabel: 'Source Code',
     theme: 'canteen',
@@ -66,8 +66,8 @@ export const projectsData: Project[] = [
     description:
       'Flask-based smart agriculture dashboard visualizing soil moisture, temperature, and IoT sensor telemetry for data-driven crop care.',
     techStack: ['Python', 'Flask', 'Data Analysis', 'IoT'],
-    liveUrl: 'https://your-agritrack-demo.com',
-    repoUrl: 'https://github.com/yourusername/agritrack',
+    liveUrl: 'https://agritech-hazel.vercel.app/',
+    repoUrl: 'https://github.com/JIYA-R5/Agritech',
     liveLabel: 'View Project',
     repoLabel: 'GitHub Repo',
     theme: 'agritrack',
@@ -78,8 +78,8 @@ export const projectsData: Project[] = [
     description:
       'NLP-powered ATS matcher built with Streamlit that scores resume-to-JD compatibility and pinpoints missing technical keywords.',
     techStack: ['Python', 'Streamlit', 'NLP', 'ATS Matcher'],
-    liveUrl: 'https://your-skillora.streamlit.app',
-    repoUrl: 'https://github.com/yourusername/skillora',
+    liveUrl: 'https://matchresume-delta.vercel.app/',
+    repoUrl: 'https://github.com/JIYA-R5/resume-jd-matcher',
     liveLabel: 'Live App',
     repoLabel: 'GitHub Repo',
     theme: 'skillora',
