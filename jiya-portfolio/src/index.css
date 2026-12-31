@@ -3,3 +3,21 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* photo के पीछे वाला पुराना square box हटाएँ */
+div:has(> img[src*="avatar.png"]) {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+/* photo frame: हल्के गोल corners, gradient border, tilt */
+img[src*="avatar.png"] {
+  box-sizing: border-box;
+  padding: 6px !important;
+  background: linear-gradient(135deg, #10b981, #06b6d4, #818cf8) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.2) !important;
+  transform: rotate(4deg) !important;
+}
